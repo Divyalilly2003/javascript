@@ -1,0 +1,21 @@
+<script>
+    var a=parseFloat(prompt('Enter the first number:'))
+    var b=parseFloat(prompt('Enter the second number:'))
+    var choice=prompt('Enter your choice as + or - or * or /')
+    switch(choice){
+        case '+':
+            alert(`${a} + ${b} = ${a+b}`)
+            break;
+        case '-':
+            alert(`${a} - ${b} = ${a-b}`)
+            break;
+        case '*':
+            alert(`${a} * ${b} = ${a*b}`)
+            break;
+        case '-':
+            alert(`${a} / ${b} = ${a/b}`)
+            break;
+        default:
+            alert(` Invalid choice ${choice}`)
+    }
+</script>

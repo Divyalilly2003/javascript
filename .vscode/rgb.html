@@ -1,0 +1,18 @@
+<script>
+let char = prompt("Enter a character (r, g, b):").toLowerCase();
+if (char === 'r' || char === 'g' || char === 'b') {
+    if (char === 'r') {
+        alert("RED is a lucky color.");
+    } else {
+        if (char === 'g') {
+            alert("GREEN is a lucky color.");
+        } else {
+            if (char === 'b') {
+                alert("BLUE is a lucky color.");
+            }
+        }
+    }
+} else {
+    alert("Invalid choice. Please enter only 'r', 'g', or 'b'.");
+}
+</script>

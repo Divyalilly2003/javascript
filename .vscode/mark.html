@@ -1,0 +1,15 @@
+<script>
+    var scores=[80,90,28,72,55,89]
+    var n=scores.length
+    var passed =true
+    
+    for(i=0;i<n;i++)
+    if(scores[i]<35){
+        passed=false
+        break
+    }
+    if(passed)
+    console.log(`students passed in the exam`)
+    else
+    console.log(`students failed in the exam`)
+</script>

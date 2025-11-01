@@ -1,0 +1,12 @@
+<script>
+    var n=parseInt(prompt("Enter the number of integers: "));
+    var arr=[];
+    for(var i=0;i<n;i++){
+        var num=parseInt(prompt("Enter integer ${i+1}: "));
+        arr.push(num);
+    }
+    alert("Integers from bottom to top : ")
+    for(var i=arr.length-1;i>=0;i--){
+        console.log(arr[i]);
+    }
+</script>

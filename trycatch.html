@@ -1,0 +1,9 @@
+<script>
+    try{
+        let result=10/0;
+        console.log(result);
+        throw new Error("Custom error thrown");
+    }catch(error){
+        console.log(error.message);
+    }
+</script>

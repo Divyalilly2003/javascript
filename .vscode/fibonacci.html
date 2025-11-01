@@ -1,0 +1,15 @@
+<script>
+    var n = parseInt(prompt(`How many fibonacci terms do you want to generate`))
+    document.write(`<h1>First ${n} terms of fibonacci series are:</h1>`)
+    var str=''
+    var first=0
+    var second=1
+    var nextfib=0
+    for(i=0;i<=n;i++){
+        str+=nextfib+''
+        first=second
+        second=nextfib
+        nextfib=first+second
+    }
+    document.write(`<h2>` + str + `</h2>`)
+</script>

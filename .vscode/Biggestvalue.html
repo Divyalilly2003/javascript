@@ -1,0 +1,14 @@
+<script>
+    var arr=[10,18,17,5,22,14,9,4,3,1,12]
+    var n=arr.length
+    var big=arr[0] //assume first element is biggest
+    var small=arr[0]//assume first element is smallest
+    for(i=1;i<=n-1;i++)
+    if(arr[i]>big)
+    big=arr[i]
+    else if(arr[i]<small)
+    small=arr[i]
+    console.log(arr)
+    console.log("Biggest value is " + big)
+    console.log("Smallest value is " + small)
+</script>

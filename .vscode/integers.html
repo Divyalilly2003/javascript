@@ -1,0 +1,18 @@
+<script>
+    var n=parseInt(prompt("Enter how many random integers to generate: "));
+    var arr=[];
+    for(var i=0;i<n;i++){
+        var num=Math.floor(Math.random()*100);
+        arr.push(num);
+    }
+    var evencount=0;
+    var oddcount=0;
+    for(var i=0;i<arr.length;i++){
+        if(arr[i]%2==0)
+            evencount++;
+        else
+            oddcount++;
+    }
+    alert(`Generated integers: ${arr.join(", ")}`);
+    alert(`Even numbers count: ${evencount}\nOdd numbers count: ${oddcount}`);
+</script>

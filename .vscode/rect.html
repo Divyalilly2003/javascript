@@ -1,0 +1,9 @@
+<script>
+    var length = parseFloat(prompt("Enter the length"));
+    var breadth = parseFloat(prompt("Enter the breadth"));
+    var area = (length === breadth) 
+        ? length * length 
+        : length * breadth;
+    var shape = (length === breadth) ? "Square" : "Rectangle";
+    document.write("<h2>The shape is a " + shape + " and its area is " + area + " square units.</h2>");
+</script>

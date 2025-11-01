@@ -1,0 +1,9 @@
+<script>
+document.getElementById("child").addEventListener("click", () => {
+  console.log("Child clicked");
+}, false); // Bubbling phase
+
+document.getElementById("parent").addEventListener("click", () => {
+  console.log("Parent clicked");
+}, true); // Capturing phase
+</script>
